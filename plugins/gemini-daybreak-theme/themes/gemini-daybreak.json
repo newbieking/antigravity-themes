@@ -1,0 +1,57 @@
+{
+  "id": "gemini-daybreak",
+  "label": "Gemini Daybreak",
+  "mode": "light",
+  "seeds": {
+    "background": "#f7f9ff",
+    "foreground": "#1f2440",
+    "primary": "#4f68e6",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9a39b8",
+    "sidebar": "#eef2ff",
+    "card": "#ffffff",
+    "homeGlow": "#8ca6ff33",
+    "border": "#5868b824",
+    "cardBorder": "#6b78d12e",
+    "link": "#2b6ed6",
+    "success": "#177f62",
+    "warning": "#9f6400",
+    "error": "#c43055",
+    "sidebarStrong": "#e5ebff",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#4858a84a",
+    "cardBorderStrong": "#4f68e654"
+  },
+  "syntax": {
+    "comment": "#667099",
+    "punctuation": "#4b5580",
+    "property": "#2265c4",
+    "deleted": "#c43055",
+    "inserted": "#177f62",
+    "tag": "#a6389c",
+    "constant": "#a85a0a",
+    "number": "#b83677",
+    "string": "#157a65",
+    "attrName": "#5c4cc7",
+    "builtin": "#2668bd",
+    "operator": "#7d3bc2",
+    "variable": "#252c4d",
+    "attrValue": "#1b785f",
+    "keyword": "#7442d4",
+    "function": "#2e5fd1",
+    "className": "#9e38a8",
+    "regex": "#9a5d06"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini-daybreak-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gemini-daybreak-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

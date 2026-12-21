@@ -13,7 +13,6 @@ Each directory under `plugins/` is an independent Antigravity theme plugin — i
 | Plugin | Display Label | Mode | Wallpapers | Bundle Size |
 | :--- | :--- | :---: | :--- | :---: |
 | [`plugins/gemini-daybreak-theme`](plugins/gemini-daybreak-theme) | **Gemini Daybreak** | Light | Animated WebP — Home (`1280×720`, 46-frame seamless loop) + Chat bottom-right safe area (`1600×1000`, 48-frame seamless loop, zero text overlap) | ~2.78 MiB |
-| [`plugins/gemini-starlight-theme`](plugins/gemini-starlight-theme) | **Gemini Starlight** | Dark | Animated SVG — Home hero + starry Chat backdrop + bottom-peeking Chat column layer (CSS `@keyframes`, `prefers-reduced-motion` aware) | ~188 KiB |
 
 ### Preview — Gemini Daybreak (Light)
 
@@ -21,17 +20,18 @@ Each directory under `plugins/` is an independent Antigravity theme plugin — i
 | :---: | :---: |
 | ![Gemini Daybreak Home](plugins/gemini-daybreak-theme/assets/gemini-daybreak-home.webp) | ![Gemini Daybreak Chat](plugins/gemini-daybreak-theme/assets/gemini-daybreak-chat.webp) |
 
-### Preview — Gemini Starlight (Dark)
-
-| Home | Chat Backdrop |
-| :---: | :---: |
-| ![Gemini Starlight Home](plugins/gemini-starlight-theme/assets/gemini-home.svg) | ![Gemini Starlight Chat](plugins/gemini-starlight-theme/assets/gemini-chat.svg) |
-
 ---
 
 ## Installation
 
-Copy any desired plugin folder from `plugins/` into your global Antigravity plugins directory:
+### Option 1: Download Release Zip (Recommended)
+
+Download `gemini-daybreak-theme-v1.0.0.zip` from the [Releases](https://github.com/newbieking/antigravity-themes/releases) page and extract the `gemini-daybreak-theme` folder into your global Antigravity plugins directory:
+
+- **Windows:** `%USERPROFILE%\.gemini\config\plugins\`
+- **macOS / Linux:** `~/.gemini/config/plugins/`
+
+### Option 2: Git Clone
 
 - **Windows (PowerShell):**
   ```powershell
@@ -65,13 +65,6 @@ antigravity-themes/
       assets/
         gemini-daybreak-home.webp
         gemini-daybreak-chat.webp
-    gemini-starlight-theme/
-      plugin.json
-      themes/gemini-starlight.json
-      assets/
-        gemini-home.svg
-        gemini-chat.svg
-        gemini-chat-column.svg
 ```
 
 ---
